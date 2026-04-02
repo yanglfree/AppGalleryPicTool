@@ -1,0 +1,18 @@
+{
+  "name": "appgallerypictool",
+  "version": "1.0.0",
+  "description": "应用商店截图处理工具 — 批量裁剪、调整截图以满足各应用商店上传规范",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/AppGalleryPicTool"
+  },
+  "scripts": {
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.10.1"
+  }
+}
